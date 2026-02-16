@@ -1,0 +1,14 @@
+{
+  "type": "resturent",
+  "data": {
+    "type": "F",
+    "id": "1",
+    "name": "Ritwika's Kitchn",
+    "city": "Kolkata",
+    "area": "Dumdum",
+    "totalRatingString": "500+ Rating",
+    "avgRating": "4.2",
+    "cuisines": ["Burgers", "Briyani", "Snacks", "Fast Food"],
+    "promated": true
+  }
+}
